@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="7 2 52 52">
+  <defs>
+    <linearGradient id="vr-back" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d3f8f"/>
+      <stop offset="1" stop-color="#0f2457"/>
+    </linearGradient>
+    <linearGradient id="vr-wrap" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#58a6ec"/>
+      <stop offset="1" stop-color="#1f4fae"/>
+    </linearGradient>
+    <linearGradient id="vr-front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a86e0"/>
+      <stop offset="1" stop-color="#1a3f94"/>
+    </linearGradient>
+    <linearGradient id="vr-leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#63b6c6"/>
+      <stop offset="1" stop-color="#1d5064"/>
+    </linearGradient>
+  </defs>
+
+
+  <!-- stem with thorns -->
+  <path d="M32 32 C31 40, 33.5 48, 31.5 61" fill="none" stroke="#a3aec2" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M31.7 43 L29 41.6 L31.9 41.8 Z M32.6 53 L35.2 51.2 L32.5 51.4 Z M32.4 37 L34.6 35.8 L32.3 35.6 Z" fill="#a3aec2"/>
+
+  <!-- leaves -->
+  <g stroke="#11303f" stroke-width="0.6" stroke-linejoin="round">
+    <path d="M32.6 40 C36 33.5, 43 29.5, 53 29.5 C50.5 37, 42 42, 32.6 40 Z" fill="url(#vr-leaf)"/>
+    <path d="M33.4 39.4 C39 36, 45 33, 51 30.6 M38 36.9 C39.5 35.4, 41 34, 42.6 33.2 M43.2 34.6 C44.6 33.2, 46 32.2, 47.6 31.6 M37.6 37.6 C39.6 38.4, 41.4 38.6, 43 38.4" fill="none"/>
+    <path d="M31.8 49.5 C27 43.5, 20 40.5, 12 42 C15.5 48.5, 23 51.5, 31.8 49.5 Z" fill="url(#vr-leaf)"/>
+    <path d="M30.8 48.9 C26 46.2, 20 44, 14 42.6 M26 46.6 C24.8 45, 23.4 43.6, 21.8 42.6 M20.8 44.4 C19.6 43.2, 18.2 42.4, 16.6 41.9 M25.4 47.2 C23.6 48.4, 21.6 48.9, 19.8 48.8" fill="none"/>
+  </g>
+
+  <!-- bloom -->
+  <g stroke="#0b1b45" stroke-width="0.7" stroke-linejoin="round">
+    <!-- back petals with flared tips -->
+    <path d="M13 12.5 C17 9.5, 21 10, 23.5 11.2 C25.5 5.5, 38.5 5.5, 40.5 11.2 C43 10, 47 9.5, 51 12.5 C49.5 15, 48 17, 47.2 19 C46.5 27.5, 40 33, 32 33 C24 33, 17.5 27.5, 16.8 19 C16 17, 14.5 15, 13 12.5 Z"
+          fill="url(#vr-back)"/>
+    <!-- opening with inner petals -->
+    <path d="M22.5 14.5 C25 9.5, 30 8.8, 32 11 C34 8.8, 39 9.5, 41.5 14.5 C37.5 17.5, 26.5 17.5, 22.5 14.5 Z" fill="#4b98e4"/>
+    <path d="M26.5 14.6 C27.5 11.6, 31 11, 32.4 12.6 C34 11.4, 37 12.2, 37.6 14.6 C34.6 16.2, 29.6 16.2, 26.5 14.6 Z" fill="#7cc6f5"/>
+    <path d="M29 14.4 C29.4 12.8, 34.4 12.6, 35 14 C35.2 15.2, 31.4 15.6, 31.2 14.4 C31.1 13.8, 32.6 13.6, 33 14.1" fill="none" stroke-linecap="round"/>
+    <!-- left wrapping petal -->
+    <path d="M13 12.5 C17 13.5, 21 15, 24.2 17.2 C25 23.5, 28 29.5, 33 33 C24.5 33.4, 17.8 28, 16.8 19.6 C16 17.2, 14.5 15, 13 12.5 Z" fill="url(#vr-wrap)"/>
+    <!-- right wrapping petal -->
+    <path d="M51 12.5 C47 13.5, 43 15.2, 39.8 17.4 C39 23.5, 36 29.5, 31 33 C39.5 33.4, 46.2 28, 47.2 19.6 C48 17.2, 49.5 15, 51 12.5 Z" fill="url(#vr-wrap)"/>
+    <!-- centre front petal -->
+    <path d="M24.2 17.2 C28 19.6, 36 19.6, 39.8 17.4 C39.4 25, 36 30, 32 32.6 C28 30, 24.6 25, 24.2 17.2 Z" fill="url(#vr-front)"/>
+    <path d="M24.2 17.2 C28 19.6, 36 19.6, 39.8 17.4 C36 21.4, 28 21.4, 24.2 17.2 Z" fill="#7cc6f5"/>
+    <!-- sepals -->
+    <path d="M27.5 31.4 C28.8 34, 30.8 34.6, 32 34 C33.2 34.6, 35.2 34, 36.5 31.4 C35 32.6, 33.5 33, 32 33 C30.5 33, 29 32.6, 27.5 31.4 Z" fill="#2f6f86" stroke="#11303f" stroke-width="0.5"/>
+  </g>
+</svg>
